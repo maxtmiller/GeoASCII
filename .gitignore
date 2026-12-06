@@ -60,6 +60,8 @@ dist
 .temp
 .cache
 *.md
+!README.md
+!DEVELOPMENT.md
 
 # Stores VSCode versions used for testing VSCode extensions
 .vscode-test
